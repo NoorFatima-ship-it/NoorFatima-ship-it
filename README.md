@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Noor Fatima 👋
 
-<!--
-**NoorFatima-ship-it/NoorFatima-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring Computer Science student currently pursuing my studies at Virtual University. I am passionate about learning software development, problem-solving, and building a strong foundation in programming.
 
-Here are some ideas to get you started:
+### 🚀 About Me:
+- 🎓 **Education:** Student at Virtual University (VU)
+- 💻 **Current Focus:** Fundamentals of Programming (C++) & Development Tools
+- ⚙️ **IDE of Choice:** Visual Studio Code (configured with Prettier & Material Icon Theme for clean workflows!)
+- 🌱 **Learning Journey:** Actively working on building solid foundational logic and coding habits.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Tools I'm Learning:
+- **Languages:** C++ (Core concepts)
+- **Editor:** VS Code
+- **Version Control:** Git & GitHub
+
+### 📈 My Goals:
+- To master object-oriented programming concepts.
+- To write clean, readable, and well-formatted code.
+- To share my university projects and coding assignments here.
+
+---
+*“The beautiful thing about learning is nobody can take it away from you.”*
